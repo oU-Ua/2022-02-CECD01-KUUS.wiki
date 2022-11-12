@@ -1,5 +1,3 @@
-## My Flight Aware / KUUS
-
 <details>
 <summary>/api/users/register - 로그인 회원 등록</summary>
 
